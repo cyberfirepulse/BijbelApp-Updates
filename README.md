@@ -1,6 +1,6 @@
 # BijbelApp · CyberFirePulse
 
-[Download BijbelApp 1.0.1 voor Windows 10 en 11 (x64)](https://github.com/cyberfirepulse/BijbelApp-Updates/releases/download/bijbelapp-v1.0.1/BijbelApp-1.0.1-Setup.exe)
+[Download BijbelApp 1.0.7 voor Windows 10 en 11 (x64)](https://github.com/cyberfirepulse/BijbelApp-Updates/releases/download/bijbelapp-v1.0.7/BijbelApp-1.0.7-Setup.exe)
 
 Installeer de app met de Nederlandstalige wizard. Je kunt BijbelApp 14 dagen zonder registratie gebruiken. Daarna heb je een BIJBELAPP-registratiesleutel nodig. De installer is niet digitaal ondertekend.
 
@@ -8,9 +8,9 @@ BijbelApp bevat de Statenvertaling en de KJV met Strong's, een interactieve tijd
 
 ## Bestand controleren
 
-SHA-256 van de installer voor 1.0.1
+SHA-256 van de installer voor 1.0.7
 
-    c01ff742ea08fdf171da4e5081c903aa1cd2095c43db68901872740217ce7657
+    5EAD7D20F5D0CA2AF91C19D9A6517519A1047C044777036DEB8D8B4FFCD4C488
 
 Het bestand [update.json](update.json) wordt automatisch door BijbelApp gelezen.
 
