@@ -1,11 +1,11 @@
 {
   "product": "BIJBELAPP",
-  "version": "1.0.5",
-  "tag": "bijbelapp-v1.0.5",
-  "release_seq": 6,
   "complete": {
-    "sha256": "A3CB54AB76A40D3C4C4A8953E55A7F6108768F8CE758255DC1B8451FCF6A66CC",
-    "download_url": "https://github.com/cyberfirepulse/BijbelApp-Updates/releases/download/bijbelapp-v1.0.5/BijbelApp-1.0.5-Setup.exe",
-    "filename": "BijbelApp-1.0.5-Setup.exe"
-  }
+    "download_url": "https://github.com/cyberfirepulse/BijbelApp-Updates/releases/download/bijbelapp-v1.0.7/BijbelApp-1.0.7-Setup.exe",
+    "sha256": "5EAD7D20F5D0CA2AF91C19D9A6517519A1047C044777036DEB8D8B4FFCD4C488",
+    "filename": "BijbelApp-1.0.7-Setup.exe"
+  },
+  "release_seq": 8,
+  "tag": "bijbelapp-v1.0.7",
+  "version": "1.0.7"
 }
